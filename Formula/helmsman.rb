@@ -2,28 +2,28 @@
 class Helmsman < Formula
   desc "Terminal UI for Kubernetes that shows what is wrong at a glance"
   homepage "https://github.com/rsmrtk/helmsman"
-  version "2.0.0"
+  version "2.1.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/rsmrtk/helmsman/releases/download/v#{version}/helmsman_Darwin_arm64.tar.gz"
-      sha256 "e8857c2aa2e9d0e5216448dddd976fc431f3a1a94c60b363d80e17c7d630096b"
+      sha256 "3ac4fe1bb03584f6ad872a7736ed02ff3617d96591500b29a1ced68a726e164d"
     end
     on_intel do
       url "https://github.com/rsmrtk/helmsman/releases/download/v#{version}/helmsman_Darwin_amd64.tar.gz"
-      sha256 "c4ae3183053cf7d7077535293b07636de6077ad1f0d8d23c2204e8b1614b1181"
+      sha256 "55c723fd561bb77fe893d89f452000ca54c0694769e7e3bf65cbea886163e730"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/rsmrtk/helmsman/releases/download/v#{version}/helmsman_Linux_arm64.tar.gz"
-      sha256 "193fa6e9ea68a028c3b3bf3226b9de2f82846f5e1c8124eae7c8e646b163a227"
+      sha256 "c0903ad0dd25ce174885d2b96655a7146deeccca9e7e971a7beb3ba61f257e8e"
     end
     on_intel do
       url "https://github.com/rsmrtk/helmsman/releases/download/v#{version}/helmsman_Linux_amd64.tar.gz"
-      sha256 "2d2fff7776e27085369f52f75eb4a9c20fe6cf4d9993035e536c2b8458ccbfb2"
+      sha256 "410d79ea9294f464607f8705eb10a78f7411e314d021da826fc82a9303fa3272"
     end
   end
 
