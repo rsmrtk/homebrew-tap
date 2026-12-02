@@ -8,22 +8,22 @@ class Helmsman < Formula
   on_macos do
     on_arm do
       url "https://github.com/rsmrtk/helmsman/releases/download/v#{version}/helmsman_Darwin_arm64.tar.gz"
-      sha256 "3ac4fe1bb03584f6ad872a7736ed02ff3617d96591500b29a1ced68a726e164d"
+      sha256 "7d7f5e14c8fb874b64ee69d3e388077c36c890ffa4c6367634b2a07b90e34385"
     end
     on_intel do
       url "https://github.com/rsmrtk/helmsman/releases/download/v#{version}/helmsman_Darwin_amd64.tar.gz"
-      sha256 "55c723fd561bb77fe893d89f452000ca54c0694769e7e3bf65cbea886163e730"
+      sha256 "6e73a880a2b71bee088d2c1d7f9d6fa5d6433f3f705d2beb748f494c884af8cd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/rsmrtk/helmsman/releases/download/v#{version}/helmsman_Linux_arm64.tar.gz"
-      sha256 "c0903ad0dd25ce174885d2b96655a7146deeccca9e7e971a7beb3ba61f257e8e"
+      sha256 "1228832cc36b86a2966eff07df7942eefd4a518e694efa8c31ea7bd0544a1d22"
     end
     on_intel do
       url "https://github.com/rsmrtk/helmsman/releases/download/v#{version}/helmsman_Linux_amd64.tar.gz"
-      sha256 "410d79ea9294f464607f8705eb10a78f7411e314d021da826fc82a9303fa3272"
+      sha256 "1d0addd815266c3dd7c8a576a43dcfce032d96acd4b40808659cf17609b48f96"
     end
   end
 
